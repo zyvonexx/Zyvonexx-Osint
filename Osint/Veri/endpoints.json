@@ -1,0 +1,25 @@
+{
+  "kategori": "exposure_and_endpoint_analysis",
+  "aciklama": "Standart web kesif dosyalari, iyi bilinen meta uclari ve yapilandirma izleri",
+  "uclar": [
+    { "yol": "/robots.txt", "tur": "erisim_kurallari", "risk": "bilgi" },
+    { "yol": "/sitemap.xml", "tur": "site_haritasi", "risk": "bilgi" },
+    { "yol": "/sitemap_index.xml", "tur": "site_haritasi", "risk": "bilgi" },
+    { "yol": "/.well-known/security.txt", "tur": "guvenlik_iletisim", "risk": "bilgi" },
+    { "yol": "/security.txt", "tur": "guvenlik_iletisim", "risk": "bilgi" },
+    { "yol": "/.well-known/assetlinks.json", "tur": "mobil_uygulama_meta", "risk": "dusuk" },
+    { "yol": "/.well-known/apple-app-site-association", "tur": "mobil_uygulama_meta", "risk": "dusuk" },
+    { "yol": "/.well-known/openid-configuration", "tur": "kimlik_dogrulama_meta", "risk": "orta" },
+    { "yol": "/.well-known/jwks.json", "tur": "acik_anahtar_meta", "risk": "orta" },
+    { "yol": "/humans.txt", "tur": "ekip_bilgisi", "risk": "bilgi" },
+    { "yol": "/ads.txt", "tur": "reklam_kaydi", "risk": "bilgi" },
+    { "yol": "/manifest.json", "tur": "uygulama_manifest", "risk": "bilgi" },
+    { "yol": "/crossdomain.xml", "tur": "eski_erisim_politikasi", "risk": "dusuk" },
+    { "yol": "/swagger.json", "tur": "api_dokumantasyonu", "risk": "orta" },
+    { "yol": "/openapi.json", "tur": "api_dokumantasyonu", "risk": "orta" },
+    { "yol": "/api/health", "tur": "servis_durum_ucu", "risk": "dusuk" },
+    { "yol": "/server-status", "tur": "sunucu_durum_sayfasi", "risk": "yuksek" },
+    { "yol": "/.git/HEAD", "tur": "surum_kontrol_izi", "risk": "yuksek" },
+    { "yol": "/.env", "tur": "ortam_degiskeni_dosyasi", "risk": "yuksek" }
+  ]
+}

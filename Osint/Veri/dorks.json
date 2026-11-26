@@ -1,0 +1,48 @@
+{
+  "kategori": "dork_and_sensitive_footprint_hunter",
+  "aciklama": "Hedef domain veya anahtar kelime icin hassas iz ve arama operatore kurallari",
+  "dork_kurallari": [
+    {
+      "id": "DORK-01",
+      "kategori": "yedek_ve_arsiv",
+      "risk": "yuksek",
+      "baslik": "Sikistirilmis yedek ve veritabani arsivleri",
+      "dork": "site:{domain} (ext:sql OR ext:bak OR ext:zip OR ext:tar OR ext:gz OR ext:7z OR ext:rar)"
+    },
+    {
+      "id": "DORK-02",
+      "kategori": "yapilandirma_ve_ortam",
+      "risk": "kritik",
+      "baslik": "Ortam degiskenleri ve konfigurasyon dosyalari",
+      "dork": "site:{domain} (inurl:.env OR inurl:config.php OR inurl:wp-config.php OR inurl:web.config OR ext:yml OR ext:yaml OR ext:ini)"
+    },
+    {
+      "id": "DORK-03",
+      "kategori": "hassas_dokumanlar",
+      "risk": "orta",
+      "baslik": "Kamuya acik indekslemis PDF, Excel ve metin dokumanlari",
+      "dork": "site:{domain} (ext:pdf OR ext:xls OR ext:xlsx OR ext:csv OR ext:txt OR ext:log)"
+    },
+    {
+      "id": "DORK-04",
+      "kategori": "panel_ve_giris",
+      "risk": "orta",
+      "baslik": "Yonetim, giris ve arayuz panelleri",
+      "dork": "site:{domain} (inurl:admin OR inurl:login OR inurl:dashboard OR inurl:cpanel OR inurl:phpmyadmin OR intitle:\"login\")"
+    },
+    {
+      "id": "DORK-05",
+      "kategori": "dizin_ve_depo_izi",
+      "risk": "yuksek",
+      "baslik": "Acik dizin listelemeleri ve Git/SVN izleri",
+      "dork": "site:{domain} (intitle:\"index of /\" OR inurl:/.git OR inurl:/.svn OR inurl:/backup OR inurl:/uploads)"
+    },
+    {
+      "id": "DORK-06",
+      "kategori": "harici_sizinti_ve_bahsetme",
+      "risk": "yuksek",
+      "baslik": "Kod, paste ve dis kaynaklarda hedef gecen izler",
+      "dork": "\"{hedef}\" (site:github.com OR site:gitlab.com OR site:pastebin.com OR site:trello.com OR \"api_key\" OR \"secret\")"
+    }
+  ]
+}
